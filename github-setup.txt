@@ -1,0 +1,38 @@
+🚀 LANGKAH-LANGKAH PUSH KE GITHUB
+
+1. BUKA BROWSER DAN BUAT REPOSITORY BARU:
+   - Pergi ke https://github.com
+   - Login ke akun GitHub Anda
+   - Klik tombol "+" di pojok kanan atas
+   - Pilih "New repository"
+   - Nama repository: "portofolio-web" (atau nama lain yang Anda inginkan)
+   - Deskripsi: "Portfolio website modern dengan animasi menarik"
+   - Pilih "Public" (agar bisa diakses orang lain)
+   - JANGAN centang "Add a README file" (karena sudah ada)
+   - Klik "Create repository"
+
+2. COPY URL REPOSITORY:
+   - Setelah repository dibuat, copy URL yang muncul
+   - Contoh: https://github.com/username/portofolio-web.git
+
+3. JALANKAN PERINTAH INI DI TERMINAL (ganti URL dengan URL repository Anda):
+
+git remote add origin https://github.com/USERNAME/portofolio-web.git
+git push -u origin main
+
+4. JIKA DIMINTA LOGIN:
+   - Masukkan username GitHub Anda
+   - Untuk password, gunakan Personal Access Token (bukan password biasa)
+   - Cara buat token: GitHub Settings > Developer settings > Personal access tokens > Generate new token
+
+5. UNTUK DEPLOY KE GITHUB PAGES (OPSIONAL):
+   - Pergi ke repository di GitHub
+   - Klik tab "Settings"
+   - Scroll ke bawah ke bagian "Pages"
+   - Source: pilih "Deploy from a branch"
+   - Branch: pilih "main"
+   - Folder: pilih "/ (root)"
+   - Klik "Save"
+   - Website akan tersedia di: https://username.github.io/portofolio-web
+
+🎉 SELESAI! Portfolio Anda sudah online di GitHub!
